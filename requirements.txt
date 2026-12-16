@@ -1,0 +1,12 @@
+# Core AI & LLM SDK
+google-genai>=1.0.0
+
+# Embeddings & Vector Similarity Search
+sentence-transformers>=2.2.0
+numpy>=1.24.0
+
+# Environment Configuration
+python-dotenv>=1.0.0
+
+# Testing
+pytest>=8.0.0

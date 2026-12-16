@@ -1,0 +1,209 @@
+{
+  "metadata": {
+    "source": "TripMate Mock Weather Dataset",
+    "is_mock_data": true,
+    "disclaimer": "Illustrative seasonal estimates created for a technical assessment exercise. This is mock data, NOT a real-time weather forecast."
+  },
+  "cities": {
+    "Tokyo": {
+      "January": {
+        "conditions": "Cool, crisp, and mostly dry with clear sunny days",
+        "temp_range_c": { "min": 2, "max": 10 }
+      },
+      "February": {
+        "conditions": "Cool and mostly dry with occasional chilly winds",
+        "temp_range_c": { "min": 3, "max": 11 }
+      },
+      "March": {
+        "conditions": "Mild early spring with occasional light rain",
+        "temp_range_c": { "min": 6, "max": 14 }
+      },
+      "April": {
+        "conditions": "Mild and pleasant spring weather with cherry blossoms",
+        "temp_range_c": { "min": 10, "max": 19 }
+      },
+      "May": {
+        "conditions": "Warm and comfortable with moderate humidity",
+        "temp_range_c": { "min": 15, "max": 23 }
+      },
+      "June": {
+        "conditions": "Warm, humid, and rainy during the summer rainy season",
+        "temp_range_c": { "min": 19, "max": 26 }
+      },
+      "July": {
+        "conditions": "Hot and humid with occasional summer showers",
+        "temp_range_c": { "min": 23, "max": 30 }
+      },
+      "August": {
+        "conditions": "Very hot and humid with possible late-summer storms",
+        "temp_range_c": { "min": 24, "max": 31 }
+      },
+      "September": {
+        "conditions": "Warm and humid with potential typhoon-season rain",
+        "temp_range_c": { "min": 20, "max": 27 }
+      },
+      "October": {
+        "conditions": "Mild and comfortable autumn weather with occasional rain",
+        "temp_range_c": { "min": 14, "max": 22 }
+      },
+      "November": {
+        "conditions": "Cool, crisp, and generally dry autumn days",
+        "temp_range_c": { "min": 9, "max": 17 }
+      },
+      "December": {
+        "conditions": "Cool and dry with clear winter skies",
+        "temp_range_c": { "min": 4, "max": 12 }
+      }
+    },
+    "Bangkok": {
+      "January": {
+        "conditions": "Warm, sunny, and relatively dry during the cool season",
+        "temp_range_c": { "min": 22, "max": 32 }
+      },
+      "February": {
+        "conditions": "Warm and mostly dry with rising afternoon heat",
+        "temp_range_c": { "min": 24, "max": 33 }
+      },
+      "March": {
+        "conditions": "Hot and humid with mostly sunny skies",
+        "temp_range_c": { "min": 26, "max": 35 }
+      },
+      "April": {
+        "conditions": "Very hot and humid during the peak hot season",
+        "temp_range_c": { "min": 27, "max": 36 }
+      },
+      "May": {
+        "conditions": "Hot and humid with increasing afternoon showers",
+        "temp_range_c": { "min": 26, "max": 35 }
+      },
+      "June": {
+        "conditions": "Warm and humid with short, heavy monsoon rain bursts",
+        "temp_range_c": { "min": 26, "max": 33 }
+      },
+      "July": {
+        "conditions": "Warm and humid with frequent tropical rain showers",
+        "temp_range_c": { "min": 25, "max": 33 }
+      },
+      "August": {
+        "conditions": "Humid with regular monsoon downpours",
+        "temp_range_c": { "min": 25, "max": 33 }
+      },
+      "September": {
+        "conditions": "Very wet with heavy afternoon and evening monsoon rain",
+        "temp_range_c": { "min": 25, "max": 32 }
+      },
+      "October": {
+        "conditions": "Warm and humid with easing monsoon showers",
+        "temp_range_c": { "min": 25, "max": 32 }
+      },
+      "November": {
+        "conditions": "Warm and more comfortable as humidity drops",
+        "temp_range_c": { "min": 23, "max": 32 }
+      },
+      "December": {
+        "conditions": "Warm, sunny, and lower humidity in the cool season",
+        "temp_range_c": { "min": 21, "max": 31 }
+      }
+    },
+    "Barcelona": {
+      "January": {
+        "conditions": "Mild winter days with cool nights and occasional rain",
+        "temp_range_c": { "min": 6, "max": 14 }
+      },
+      "February": {
+        "conditions": "Cool to mild and mostly bright with light coastal breezes",
+        "temp_range_c": { "min": 7, "max": 15 }
+      },
+      "March": {
+        "conditions": "Mild spring weather with sunny intervals",
+        "temp_range_c": { "min": 9, "max": 17 }
+      },
+      "April": {
+        "conditions": "Pleasant spring temperatures with occasional light showers",
+        "temp_range_c": { "min": 11, "max": 19 }
+      },
+      "May": {
+        "conditions": "Warm, sunny, and comfortable late spring weather",
+        "temp_range_c": { "min": 14, "max": 22 }
+      },
+      "June": {
+        "conditions": "Warm and sunny with long daylight hours",
+        "temp_range_c": { "min": 18, "max": 26 }
+      },
+      "July": {
+        "conditions": "Hot and sunny Mediterranean summer weather",
+        "temp_range_c": { "min": 21, "max": 29 }
+      },
+      "August": {
+        "conditions": "Hot, humid, and sunny peak summer weather",
+        "temp_range_c": { "min": 22, "max": 29 }
+      },
+      "September": {
+        "conditions": "Warm and pleasant early autumn with occasional showers",
+        "temp_range_c": { "min": 18, "max": 26 }
+      },
+      "October": {
+        "conditions": "Mild and comfortable with some autumn rain",
+        "temp_range_c": { "min": 14, "max": 22 }
+      },
+      "November": {
+        "conditions": "Cooler autumn days with occasional coastal rain",
+        "temp_range_c": { "min": 10, "max": 17 }
+      },
+      "December": {
+        "conditions": "Mild winter weather with crisp evenings",
+        "temp_range_c": { "min": 7, "max": 14 }
+      }
+    },
+    "Reykjavik": {
+      "January": {
+        "conditions": "Cold and windy with short daylight and snow or sleet",
+        "temp_range_c": { "min": -3, "max": 2 }
+      },
+      "February": {
+        "conditions": "Cold and changeable with snow showers and brisk winds",
+        "temp_range_c": { "min": -2, "max": 3 }
+      },
+      "March": {
+        "conditions": "Chilly and windy with mixed rain and snow",
+        "temp_range_c": { "min": -1, "max": 4 }
+      },
+      "April": {
+        "conditions": "Cool spring weather with frequent wind and passing showers",
+        "temp_range_c": { "min": 1, "max": 6 }
+      },
+      "May": {
+        "conditions": "Cool and brightening with changeable coastal weather",
+        "temp_range_c": { "min": 4, "max": 10 }
+      },
+      "June": {
+        "conditions": "Mild summer weather with near-midnight sun and light breeze",
+        "temp_range_c": { "min": 7, "max": 12 }
+      },
+      "July": {
+        "conditions": "Mildest month with long daylight and occasional rain",
+        "temp_range_c": { "min": 9, "max": 14 }
+      },
+      "August": {
+        "conditions": "Cool to mild with changeable skies and light rain",
+        "temp_range_c": { "min": 8, "max": 13 }
+      },
+      "September": {
+        "conditions": "Crisp autumn air with wind and increasing rain",
+        "temp_range_c": { "min": 5, "max": 10 }
+      },
+      "October": {
+        "conditions": "Cold, windy, and wet with early winter chills",
+        "temp_range_c": { "min": 2, "max": 7 }
+      },
+      "November": {
+        "conditions": "Cold and blustery with rain or early snow",
+        "temp_range_c": { "min": 0, "max": 4 }
+      },
+      "December": {
+        "conditions": "Cold and dark winter weather with snow and strong winds",
+        "temp_range_c": { "min": -2, "max": 2 }
+      }
+    }
+  }
+}
