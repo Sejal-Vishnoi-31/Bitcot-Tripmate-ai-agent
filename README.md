@@ -99,7 +99,7 @@ flowchart TD
 
 ## 7. Example Queries
 
-- **Destination guide only**: `"Should I tip in Tokyo?"` -> Calls `search_destination_guide` and explains local customs.
+- **Destination guide only**: `"What should I know before visiting Tokyo?"` -> Calls `search_destination_guide` and explains local customs.
 - **Weather only**: `"What is the weather in Barcelona in May?"` -> Calls `get_weather_forecast` and returns seasonal conditions and temperature range.
 - **Multi-tool packing advice**: `"What should I pack for Reykjavik in January?"` -> Calls both `get_weather_forecast` and `search_destination_guide` to combine winter temperatures with packing tips.
 - **Unsupported request**: `"Book my flight to Bangkok."` -> Calls no tools and explains that TripMate cannot book flights, hotels, or tickets.
